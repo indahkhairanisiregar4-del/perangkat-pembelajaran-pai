@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Perangkat Pembelajaran: Iman kepada Malaikat</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root{--bg:#f1f6f6;--surf:#fff;--ink:#14303a;--mute:#4f6a73;--line:#cfe0e2;--teal:#0f6e6e;--teal-t:#dff0ef;--gold:#e0a526;--gold-t:#fbefcf;--ok:#1a7f4b;--bad:#b3362d;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1d22;--surf:#15292f;--ink:#e6f1f2;--mute:#9db7bd;--line:#26414a;--teal:#5fc4bf;--teal-t:#17383b;--gold:#f0bd48;--gold-t:#3a3013;--ok:#59c98a;--bad:#ef8a80}}
+:root[data-theme="dark"]{--bg:#0e1d22;--surf:#15292f;--ink:#e6f1f2;--mute:#9db7bd;--line:#26414a;--teal:#5fc4bf;--teal-t:#17383b;--gold:#f0bd48;--gold-t:#3a3013;--ok:#59c98a;--bad:#ef8a80}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif}
+h1,h2,h3,nav,button,th{font-family:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surf);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;gap:4px;overflow-x:auto;background:var(--surf);border-bottom:1px solid var(--line);padding:8px 12px}
+nav a{color:var(--mute);text-decoration:none;padding:6px 12px;border-radius:99px;font-size:14px;font-weight:500;white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:var(--teal-t);color:var(--teal);outline:none}
+nav a.act,nav a.act:hover{background:var(--teal);color:var(--bg)}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:36px}
+.pn a{background:var(--surf);border:1px solid var(--line);color:var(--teal);text-decoration:none;padding:10px 18px;border-radius:99px;font-family:"Bricolage Grotesque",sans-serif;font-weight:700}
+.pn a:hover{border-color:var(--teal)}
+main{max-width:860px;margin:0 auto;padding:0 18px 60px}
+section{padding-top:44px;display:none}section.on{display:block}
+h1{font-size:clamp(34px,7vw,56px);line-height:1.05;margin:36px 0 12px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(24px,4vw,32px);margin:0 0 14px;letter-spacing:-.01em}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lead{font-size:19px;color:var(--mute)}
+.who{font-size:15px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 12px}
+.chip{border:1.5px solid var(--teal);background:transparent;color:var(--teal);padding:8px 16px;border-radius:99px;font-size:16px;font-weight:700;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--teal);color:var(--bg)}
+.chip:focus-visible,.opt:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.reveal{min-height:96px;background:var(--gold-t);border-left:5px solid var(--gold);border-radius:6px;padding:14px 18px}
+.reveal b{font-family:"Bricolage Grotesque",sans-serif;font-size:20px}
+.reveal small{display:block;color:var(--mute);margin-top:4px;font-size:15px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.box{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tp{border-left:5px solid var(--teal)}
+.tp .tag{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;color:var(--teal)}
+.tp p{font-size:15.5px;margin:6px 0 0}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0}
+dt{font-weight:600;color:var(--mute)}dd{margin:0}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{display:grid;grid-template-columns:78px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps .t{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;color:var(--teal);font-size:20px;line-height:1.2}
+.steps .t small{display:block;font-weight:500;font-size:13px;color:var(--mute)}
+.steps p{margin:0 0 4px;font-size:16px}
+.steps b{font-family:"Bricolage Grotesque",sans-serif}
+.phase{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;margin:22px 0 0;color:var(--mute);font-size:15px}
+details{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-family:"Bricolage Grotesque",sans-serif;font-weight:700}
+details p{margin:10px 0 0}
+.tw{overflow-x:auto;margin:10px 0 18px}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--teal-t);color:var(--teal)}
+.q{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:20px}
+.qh{display:flex;justify-content:space-between;color:var(--mute);font-size:14px;font-family:"Bricolage Grotesque",sans-serif}
+.bar{height:6px;background:var(--line);border-radius:9px;margin:8px 0 16px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal);transition:width .25s}
+.q h3{font-size:20px;line-height:1.35;margin-bottom:14px}
+.opt{display:block;width:100%;text-align:left;background:transparent;color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin-bottom:8px;font:inherit;font-size:16px;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,transparent)}
+.fb{min-height:48px;font-size:15.5px;color:var(--mute)}
+.btn{background:var(--teal);color:var(--bg);border:0;border-radius:99px;padding:10px 22px;font-size:16px;font-weight:700;cursor:pointer}
+.score{font-family:"Bricolage Grotesque",sans-serif;font-size:56px;font-weight:800;color:var(--teal);line-height:1}
+ul.plain{margin:0;padding-left:20px}
+ul.plain li{margin-bottom:6px}
+a.lnk{color:var(--teal);word-break:break-all}
+footer{margin-top:50px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media (max-width:520px){.steps li{grid-template-columns:62px 1fr}dl{grid-template-columns:1fr}dt{margin-top:6px}}
+.hero{margin:0 -18px;padding:6px 18px 28px;background:linear-gradient(135deg,var(--teal-t),var(--gold-t));border-radius:0 0 28px 28px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.stats div{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:12px 6px;text-align:center}
+.stats b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:30px;line-height:1.1;color:var(--teal)}
+.stats span{font-size:13px;color:var(--mute)}
+.tp{--c:var(--teal);border-left-color:var(--c)}.tp .tag{color:var(--c)}
+.tp:nth-child(2){--c:#c98a0b}.tp:nth-child(3){--c:#2f7fc1}.tp:nth-child(4){--c:#c2487f}
+.box.hl{background:var(--teal-t);border-color:var(--teal)}
+.chip:nth-child(even){border-color:var(--gold)}
+.chip:nth-child(even)[aria-pressed="true"]{background:var(--gold);color:#14303a}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Navigasi">
+<a href="#beranda">Beranda</a><a href="#tujuan">Tujuan</a><a href="#modul">Modul ajar</a><a href="#lkpd">LKPD</a><a href="#asesmen">Asesmen</a><a href="#tautan">Tautan</a>
+</nav>
+<main>
+<section id="beranda" style="padding-top:0">
+<div class="hero">
+<p class="who" style="margin-top:26px">Akidah Akhlak · MTs Kelas VII · 2 × 40 menit · Model PBL</p>
+<h1>Iman kepada Malaikat-Malaikat Allah Swt</h1>
+<p class="lead">Perangkat pembelajaran PAI berbasis teknologi informasi: tujuan, modul ajar, LKPD, dan asesmen dalam satu halaman.</p>
+<p class="who">Disusun oleh Indah Khairani Siregar (NIM 24010026), PAI B semester 5, mata kuliah Desain Pembelajaran PAI Berbasis IT.</p>
+<div class="stats"><div><b>80</b><span>menit</span></div><div><b>4</b><span>tujuan</span></div><div><b>5</b><span>tahap PBL</span></div><div><b>10</b><span>malaikat</span></div></div>
+</div>
+<h2 style="margin-top:30px">Kenali sepuluh malaikat</h2>
+<p>Ketuk nama malaikat untuk melihat tugasnya dan pesan akhlaknya.</p>
+<div class="chips" id="chips" role="group" aria-label="Pilih malaikat"></div>
+<div class="reveal" id="rev" aria-live="polite"><b>Pilih satu malaikat.</b><small>Setiap malaikat menjalankan tugas atas perintah Allah Swt.</small></div>
+<p style="margin-top:18px">Iman kepada malaikat adalah rukun iman kedua: meyakini bahwa malaikat adalah makhluk gaib ciptaan Allah dari cahaya (nur), tanpa hawa nafsu, dan selalu taat. Maknanya, perbuatan kita punya pertanggungjawaban, sehingga kita berbuat baik bahkan ketika tidak ada yang melihat.</p>
+</section>
+
+<section id="tujuan">
+<h2>Identitas dan tujuan pembelajaran</h2>
+<div class="box" style="margin-bottom:16px"><dl>
+<dt>Mata pelajaran</dt><dd>Akidah Akhlak</dd>
+<dt>Jenjang</dt><dd>MTs kelas VII</dd>
+<dt>Model</dt><dd>Problem Based Learning</dd>
+<dt>Teknologi</dt><dd>Website, Canva, Kahoot, Google Sheets, proyektor, HP/laptop</dd>
+</dl></div>
+<p><b>Capaian:</b> murid memahami makna iman kepada malaikat, menyebutkan nama dan tugas 10 malaikat, dan menunjukkan perilaku yang mencerminkan keimanan itu.</p>
+<div class="grid">
+<div class="box tp"><span class="tag">TP 1</span><p>Murid kelas VII menjelaskan pengertian dan makna iman kepada malaikat setelah menyimak video dan penjelasan guru, dengan skor minimal 80.</p></div>
+<div class="box tp"><span class="tag">TP 2</span><p>Murid mengidentifikasi nama malaikat beserta tugasnya setelah menyimak video dan materi website, minimal 8 dari 10.</p></div>
+<div class="box tp"><span class="tag">TP 3</span><p>Murid menganalisis hubungan iman kepada malaikat dengan perilaku sehari-hari lewat studi kasus dan LKPD, skor rubrik minimal 80.</p></div>
+<div class="box tp"><span class="tag">TP 4</span><p>Murid menentukan dan menunjukkan perilaku yang mencerminkan iman kepada malaikat, sikap minimal baik (3 dari 4).</p></div>
+</div>
+<h3 style="margin-top:22px">Analisis murid</h3>
+<ul class="plain">
+<li>Usia 12–13 tahun, suka visual, permainan, dan gawai, sehingga dipakai video Canva dan kuis Kahoot.</li>
+<li>Materi gaib terasa abstrak, jadi dijelaskan lewat ilustrasi dan studi kasus perilaku nyata.</li>
+<li>Tidak semua murid punya HP atau kuota, jadi disiapkan kuis berpasangan, perangkat sekolah, dan materi cetak.</li>
+</ul>
+</section>
+
+<section id="modul">
+<h2>Modul ajar: 80 menit</h2>
+<p>Pembelajaran berjalan lewat lima tahap PBL, dari masalah sampai evaluasi.</p>
+<p class="phase">Pendahuluan · 10 menit</p>
+<ol class="steps">
+<li><div class="t">3 mnt</div><div><b>Salam, doa, presensi</b></div></li>
+<li><div class="t">4 mnt</div><div><b>Apersepsi dan tujuan</b><p>“Pernahkah kamu tetap jujur walau tidak ada yang melihat? Mengapa?”</p></div></li>
+<li><div class="t">3 mnt</div><div><b>Kenalkan website</b><p>Murid membuka website Ruang Belajar Ceria.</p></div></li>
+</ol>
+<p class="phase">Inti · 60 menit (sintaks PBL)</p>
+<ol class="steps">
+<li><div class="t">10 mnt<small>Tahap 1</small></div><div><b>Orientasi pada masalah</b><p>Video Canva diputar, lalu guru memberi masalah: Rafi menemukan dompet teman di kelas tanpa ada yang melihat. Murid mencatat poin penting dan berpendapat.</p></div></li>
+<li><div class="t">5 mnt<small>Tahap 2</small></div><div><b>Mengorganisasikan murid</b><p>Kelompok 4–5 murid, membagi peran, memahami tugas LKPD.</p></div></li>
+<li><div class="t">15 mnt<small>Tahap 3</small></div><div><b>Membimbing penyelidikan</b><p>Kelompok mempelajari materi di website dan menganalisis studi kasus dengan bimbingan guru.</p></div></li>
+<li><div class="t">15 mnt<small>Tahap 4</small></div><div><b>Menyajikan hasil</b><p>Dua sampai tiga kelompok presentasi, kelompok lain bertanya dan menanggapi.</p></div></li>
+<li><div class="t">15 mnt<small>Tahap 5</small></div><div><b>Menganalisis dan mengevaluasi</b><p>Guru memberi umpan balik, murid mengerjakan kuis Kahoot individu, lalu skor dibahas.</p></div></li>
+</ol>
+<p class="phase">Penutup · 10 menit</p>
+<ol class="steps">
+<li><div class="t">4 mnt</div><div><b>Menyimpulkan materi bersama</b></div></li>
+<li><div class="t">3 mnt</div><div><b>Refleksi dan penguatan</b><p>“Perilaku apa yang akan kamu biasakan mulai hari ini?”</p></div></li>
+<li><div class="t">3 mnt</div><div><b>Doa dan salam</b></div></li>
+</ol>
+<h3 style="margin-top:22px">Bila ada kendala teknologi</h3>
+<ul class="plain">
+<li>Jaringan bermasalah: materi dibagikan sebagai PDF atau cetakan dari Canva, kuis dikerjakan tertulis atau dibacakan guru.</li>
+<li>Tidak ada HP: kuis dikerjakan berpasangan atau memakai perangkat sekolah.</li>
+<li>Diskusi studi kasus tetap berjalan tanpa perangkat.</li>
+</ul>
+<h3 style="margin-top:22px">Perilaku yang mencerminkan iman kepada malaikat</h3>
+<p>Rajin beribadah, jujur, amanah, berhati-hati dalam berbicara, menaati perintah Allah, ikhlas, peduli sesama, disiplin, mengingat kematian, dan menjaga kebersihan. Contohnya: tidak menyontek di sekolah, patuh dan membantu orang tua di rumah, serta menepati janji di masyarakat.</p>
+</section>
+
+<section id="lkpd">
+<h2>LKPD: Menjadi murid yang beriman kepada malaikat</h2>
+<p>Baca satu studi kasus, pelajari materi di website, lalu jawab pertanyaan bersama kelompok.</p>
+<details><summary>Kasus 1 · Sekolah</summary><p>Saat ulangan, Dina melihat teman sebangkunya membuka catatan. Temannya berbisik, “Tenang, guru tidak melihat.”</p></details>
+<details><summary>Kasus 2 · Keluarga</summary><p>Fajar dititipi uang belanja oleh ibunya. Ia ingin menyisihkan sedikit untuk jajan tanpa memberi tahu ibunya.</p></details>
+<details><summary>Kasus 3 · Masyarakat</summary><p>Seorang murid ingin mengunggah kabar yang belum jelas kebenarannya di grup kelas karena menurutnya seru.</p></details>
+<h3 style="margin-top:18px">Pertanyaan diskusi (pilih dua kasus)</h3>
+<ol class="plain">
+<li>Apa masalah dalam kasus tersebut?</li>
+<li>Malaikat mana yang tugasnya berkaitan? Jelaskan tugasnya.</li>
+<li>Apa yang seharusnya dilakukan tokoh, dan mengapa?</li>
+<li>Apa manfaat jika perilaku itu dibiasakan?</li>
+<li>Tuliskan satu komitmen perilaku untuk kalian sendiri.</li>
+</ol>
+</section>
+
+<section id="asesmen">
+<h2>Asesmen</h2>
+<p>Pengetahuan dinilai lewat kuis Google Forms dan Kahoot, keterampilan lewat rubrik diskusi, dan sikap lewat observasi.</p>
+<div class="grid" style="margin:14px 0 18px">
+<div class="box hl"><h3>Kuis Google Forms</h3><p>10 soal pilihan ganda, dikerjakan mandiri oleh murid.</p><a class="lnk" href="https://docs.google.com/forms/d/e/1FAIpQLSeaWhThhuBhClEvzCipXRUULW6XVPnkIvs7f17sQD9ECO34IA/viewform?usp=header" target="_blank" rel="noopener">Buka Google Forms</a></div>
+<div class="box hl"><h3>Kuis Kahoot</h3><p>10 soal pilihan ganda, kompetitif dengan skor langsung.</p><a class="lnk" href="https://kahoot.it/challenge/05229134?challenge-id=a13793a5-b485-4d04-9d79-23b4cd0b4a9e_1794115320775" target="_blank" rel="noopener">Buka Kahoot</a></div>
+</div>
+<p>Mau latihan dulu? Coba kuis 10 soal di bawah ini.</p>
+<div class="q" id="quiz" aria-live="polite"></div>
+
+<h3 style="margin-top:28px">Rubrik diskusi dan presentasi</h3>
+<div class="tw"><table>
+<tr><th>Aspek</th><th>Bobot</th><th>Skor 4 (sangat baik)</th></tr>
+<tr><td>Ketepatan analisis studi kasus</td><td>40%</td><td>Analisis tepat, malaikat dan tugasnya benar</td></tr>
+<tr><td>Kelengkapan dan kerapian LKPD</td><td>25%</td><td>Semua pertanyaan terjawab rapi</td></tr>
+<tr><td>Kejelasan perilaku yang sesuai</td><td>20%</td><td>Perilaku jelas, relevan, beralasan</td></tr>
+<tr><td>Kemampuan presentasi</td><td>15%</td><td>Jelas, percaya diri, menjawab pertanyaan</td></tr>
+</table></div>
+<h3>Nilai akhir</h3>
+<div class="tw"><table>
+<tr><th>Komponen</th><th>Bobot</th><th>Sumber</th></tr>
+<tr><td>Pengetahuan</td><td>50%</td><td>Skor kuis Kahoot dan Google Forms</td></tr>
+<tr><td>Keterampilan</td><td>30%</td><td>Rubrik diskusi dan presentasi</td></tr>
+<tr><td>Sikap</td><td>20%</td><td>Lembar observasi (jujur, disiplin, tanggung jawab, kerja sama, percaya diri, menghargai)</td></tr>
+</table></div>
+<p>Tuntas jika nilai akhir minimal 80 dan sikap berkategori baik. Murid tuntas mendapat pengayaan (membuat kasus baru atau poster digital), murid yang belum tuntas mengulang materi di website lalu kuis ulang.</p>
+</section>
+
+<section id="tautan">
+<h2>Produk digital</h2>
+<div class="grid">
+<div class="box"><h3>Video Canva</h3><p><a class="lnk" href="https://canva.link/x64n289cs71qmnz" target="_blank" rel="noopener">canva.link/x64n289cs71qmnz</a></p></div>
+<div class="box"><h3>Website Ruang Belajar Ceria</h3><p><a class="lnk" href="https://ruangbelajarceriaindahkhairanisiregar.netlify.app" target="_blank" rel="noopener">ruangbelajarceriaindahkhairanisiregar.netlify.app</a></p></div>
+<div class="box"><h3>Kuis Kahoot</h3><p><a class="lnk" href="https://kahoot.it/challenge/05229134?challenge-id=a13793a5-b485-4d04-9d79-23b4cd0b4a9e_1794115320775" target="_blank" rel="noopener">Buka kuis di Kahoot</a></p></div>
+<div class="box"><h3>Kuis Google Forms</h3><p><a class="lnk" href="https://docs.google.com/forms/d/e/1FAIpQLSeaWhThhuBhClEvzCipXRUULW6XVPnkIvs7f17sQD9ECO34IA/viewform?usp=header" target="_blank" rel="noopener">Buka Google Forms</a></p></div>
+<div class="box"><h3>Rekap nilai</h3><p><a class="lnk" href="https://docs.google.com/spreadsheets/d/16rbGBuijARog_-Mj757GOdN8QAVaf-d7grzDXvjUrIg/edit?usp=sharing" target="_blank" rel="noopener">Buka Google Sheets</a></p></div>
+</div>
+<footer>Rujukan: Kementerian Agama (2014) Buku Siswa Akidah Akhlak; Fauzi (2020) Akidah Akhlak MTs 7; Ahmad (2019) PAI dan Budi Pekerti. Teknologi hanya sarana: tujuan pembelajaran yang menentukan pilihan teknologi.</footer>
+</section>
+</main>
+<script>
+var M=[["Jibril","Menyampaikan wahyu kepada para nabi dan rasul.","Menghargai ilmu dan Al-Qur’an."],["Mikail","Mengatur rezeki, termasuk hujan dan tumbuhan.","Bersyukur dan menjaga alam."],["Israfil","Meniup sangkakala pada hari kiamat.","Ingat bahwa dunia tidak kekal."],["Izrail","Mencabut nyawa makhluk hidup.","Memanfaatkan waktu untuk kebaikan."],["Munkar","Menanyai manusia di alam kubur bersama Nakir.","Menjaga keimanan."],["Nakir","Menanyai manusia di alam kubur bersama Munkar.","Memperbanyak amal saleh."],["Raqib","Mencatat amal baik manusia.","Membiasakan kebaikan."],["Atid","Mencatat amal buruk manusia.","Berhati-hati dalam berucap dan bertindak."],["Malik","Menjaga neraka.","Menjauhi dosa."],["Ridwan","Menjaga surga.","Meningkatkan ibadah dan akhlak."]];
+var cs=document.getElementById("chips"),rev=document.getElementById("rev");
+M.forEach(function(m,i){var b=document.createElement("button");b.className="chip";b.textContent=m[0];b.setAttribute("aria-pressed","false");
+b.onclick=function(){[].forEach.call(cs.children,function(c){c.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");rev.innerHTML="<b>Malaikat "+m[0]+"</b><small></small>";rev.querySelector("small").textContent="Tugas: "+m[1]+" Pesan akhlak: "+m[2]};cs.appendChild(b)});
+var Q=[
+["Iman kepada malaikat adalah rukun iman yang ke-…",["Pertama","Kedua","Ketiga","Keempat"],1,"Urutannya: iman kepada Allah, lalu kepada malaikat."],
+["Malaikat diciptakan Allah Swt dari…",["Tanah","Api","Cahaya (nur)","Air"],2,"Malaikat diciptakan dari cahaya dan tidak memiliki hawa nafsu."],
+["Malaikat yang menyampaikan wahyu kepada para nabi adalah…",["Mikail","Jibril","Israfil","Izrail"],1,"Jibril menyampaikan wahyu, termasuk Al-Qur’an kepada Nabi Muhammad saw."],
+["Malaikat yang meniup sangkakala pada hari kiamat adalah…",["Israfil","Mikail","Malik","Ridwan"],0,"Israfil meniup sangkakala atas perintah Allah."],
+["Malaikat yang mencatat amal buruk manusia adalah…",["Raqib","Atid","Nakir","Malik"],1,"Raqib mencatat amal baik, Atid mencatat amal buruk."],
+["Malaikat penjaga surga adalah…",["Malik","Munkar","Ridwan","Mikail"],2,"Ridwan menjaga surga, Malik menjaga neraka."],
+["Malaikat penjaga neraka adalah…",["Malik","Ridwan","Jibril","Atid"],0,"Malik bertugas menjaga neraka."],
+["Malaikat yang menanyai manusia di alam kubur adalah…",["Raqib dan Atid","Jibril dan Mikail","Munkar dan Nakir","Izrail dan Israfil"],2,"Munkar dan Nakir menanyai manusia di alam kubur."],
+["Rina tetap jujur mengerjakan ujian walau tidak diawasi karena sadar amalnya dicatat. Sikap ini mencerminkan…",["Takut pada guru","Iman kepada malaikat pencatat amal","Ingin mendapat pujian","Mengikuti teman"],1,"Kesadaran bahwa amal dicatat mendorong kejujuran, baik saat diawasi maupun sendirian."],
+["Mengapa orang yang beriman kepada Raqib dan Atid cenderung berhati-hati bertindak?",["Karena yakin setiap perbuatan dicatat dan dipertanggungjawabkan","Karena ingin terlihat baik","Karena takut dimarahi","Karena aturan sekolah"],0,"Keyakinan pada pencatatan amal menumbuhkan tanggung jawab."]];
+var qe=document.getElementById("quiz"),n=0,sc=0;
+function show(){if(n>=Q.length){var p=sc*10;qe.innerHTML='<div class="score">'+p+'</div><p>Kamu menjawab benar '+sc+' dari 10 soal. '+(p>=80?"Tuntas: skor minimal 80 tercapai.":"Belum tuntas. Ulangi materi lalu coba lagi.")+'</p><button class="btn" id="re">Ulangi kuis</button>';document.getElementById("re").onclick=function(){n=0;sc=0;show()};return}
+var q=Q[n];qe.innerHTML='<div class="qh"><span>Soal '+(n+1)+' dari 10</span><span>Benar: '+sc+'</span></div><div class="bar"><i style="width:'+(n*10)+'%"></i></div><h3></h3><div id="os"></div><div class="fb" id="fb"></div>';
+qe.querySelector("h3").textContent=q[0];var os=document.getElementById("os");
+q[1].forEach(function(t,i){var b=document.createElement("button");b.className="opt";b.textContent=t;b.onclick=function(){var all=os.children;for(var k=0;k<all.length;k++){all[k].disabled=true}
+all[q[2]].classList.add("ok");if(i===q[2]){sc++}else{b.classList.add("bad")}
+document.getElementById("fb").textContent=(i===q[2]?"Benar. ":"Belum tepat. ")+q[3];
+var nb=document.createElement("button");nb.className="btn";nb.textContent=n===9?"Lihat skor":"Soal berikutnya";nb.onclick=function(){n++;show()};document.getElementById("fb").appendChild(document.createElement("br"));document.getElementById("fb").appendChild(nb);nb.focus()};os.appendChild(b)})}
+show();
+var ids=["beranda","tujuan","modul","lkpd","asesmen","tautan"],nm=["Beranda","Tujuan","Modul ajar","LKPD","Asesmen","Tautan"];
+ids.forEach(function(id,i){var s=document.getElementById(id),d=document.createElement("div");d.className="pn";d.innerHTML=(i>0?'<a href="#'+ids[i-1]+'">← '+nm[i-1]+'</a>':'<span></span>')+(i<5?'<a href="#'+ids[i+1]+'">'+nm[i+1]+' →</a>':'<span></span>');s.appendChild(d)});
+function route(){var h=location.hash.slice(1);if(ids.indexOf(h)<0)h="beranda";var as=document.querySelectorAll("nav a");ids.forEach(function(id,i){document.getElementById(id).classList.toggle("on",id===h);as[i].classList.toggle("act",id===h)});window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
